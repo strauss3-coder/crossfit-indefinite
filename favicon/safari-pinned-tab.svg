@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Placeholder Safari pinned-tab mask icon for CFI Fitness.
+     Replace with the final monochrome brand mark before launch.
+     Safari recolours this using the mask-icon `color` attribute. -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="100" height="100">
+  <rect x="10" y="20" width="14" height="60" rx="3"/>
+  <rect x="76" y="20" width="14" height="60" rx="3"/>
+  <rect x="24" y="43" width="52" height="14"/>
+  <rect x="4"  y="35" width="8" height="30" rx="2"/>
+  <rect x="88" y="35" width="8" height="30" rx="2"/>
+</svg>
